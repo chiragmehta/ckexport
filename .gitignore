@@ -38,3 +38,4 @@ coverage/
 # Cache directories
 .npm
 .cache
+/.quality/

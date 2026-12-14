@@ -57,7 +57,7 @@ Run the complete non-mutating gate before a pull request:
 pnpm run validate
 ```
 
-The gate scans Git history for secrets, checks formatting and lint, typechecks with TypeScript 7 and TypeScript 6, builds the command, runs unit tests, analyzes the repository with Knip and Madge, and checks installed peer dependencies. Use `pnpm run test:coverage` for a native Node.js coverage report.
+The gate scans Git history for secrets, checks formatting and lint, analyzes the repository with Knip and Madge, typechecks with TypeScript 7 and TypeScript 6, runs unit tests, and checks installed peer dependencies. CI builds the command in a separate step. Run `pnpm run build` to check emission locally, or `pnpm run test:coverage` for a native Node.js coverage report.
 
 ## Structure
 

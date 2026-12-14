@@ -31,3 +31,5 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Validate
         run: pnpm run validate
+      - name: Build the command
+        run: pnpm run build
